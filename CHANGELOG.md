@@ -7,6 +7,33 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.6] - 2026-08-30
+
+New multi-agent Chat, one-click GitHub Skills, and simpler provider setup with more reliable workspace recovery.
+
+### Added
+
+- **Chat tabs** — dedicated conversations with Claude, Codex, OpenCode, Cursor, and Pi, including tool activity, approvals, and saved history.
+- **GitHub Skills** — search and install catalog skills in one click, or preview a public GitHub repository before installing, without CLI commands.
+- **Skill updates** — check for updates manually, inspect source revisions, and review local changes before replacing installed files.
+
+### Improved
+
+- **LLM Providers** — simpler navigation, prominent setup actions, clearer synchronization status, and explicit connection testing.
+- **Extensions** — cleaner MCP setup and JSON import, richer details, compatibility guidance, and connection diagnostics.
+- **Conversations and navigation** — smoother streaming, clearer agent activity, improved Chat titles, and more consistent tab controls.
+- **Settings and coordination** — refreshed settings and usage views, with a preference for opening agent-created tabs beside the requesting agent.
+
+### Fixed
+
+- **Workspace recovery** — restore the last workspace, session, and tab more reliably while preserving history and worktree locations.
+- **Chat and terminal lifecycle** — preserve rejected drafts, recover interrupted launches, and prevent split terminals and pending questions from becoming stuck.
+- **Agent coordination** — repeated approval-gated tab launches no longer remain blocked behind an earlier launch.
+- **Codex updates** — update and verify the installation Lori actually uses, with clearer recovery when automatic updating is unavailable.
+- **Marketplace credentials** — migrate credentials to native secure storage with verified writes and safer failure handling.
+- **MCP configuration** — preserve optional authentication fields, authorization templates, import selections, and supported legacy SSE routing.
+- **Provider and skill safety** — preserve saved routes, reject unsafe provider URLs, restore failed provider changes, and correct skill installation and update edge cases.
+
 ## [1.5.5] - 2026-08-18
 
 Native Claude and Codex conversations, complete source-control workflows, and safer parallel agent sessions in a calmer Lori workspace.
@@ -577,7 +604,8 @@ Lori unifies the AI coding CLIs you already use — Claude Code, Codex, OpenCode
 
 - macOS 11+ on Apple Silicon (M1 or later).
 
-[Unreleased]: https://github.com/loridotsh/lori/compare/v1.5.5...HEAD
+[Unreleased]: https://github.com/loridotsh/lori/compare/v1.5.6...HEAD
+[1.5.6]: https://github.com/loridotsh/lori-updates/releases/tag/v1.5.6
 [1.5.5]: https://github.com/loridotsh/lori-updates/releases/tag/v1.5.5
 [1.4.1]: https://github.com/loridotsh/lori-updates/releases/tag/v1.4.1
 [1.4.0]: https://github.com/loridotsh/lori-updates/releases/tag/v1.4.0
