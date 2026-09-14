@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.7] - 2026-09-14
+
+Clearer Enterprise controls in Settings, smoother Chat and source-control sidebars, and more reliable provider and extension setup.
+
+### Added
+
+- **Enterprise settings** — manage organization connection, devices, and policy visibility directly from Lori Settings when enrolled with Lori Enterprise.
+
+### Improved
+
+- **Chat conversations** — refined conversation layout, streaming, and controls for multi-agent sessions.
+- **Source control sidebar** — clearer right-sidebar layout and actions while reviewing changes.
+- **Provider setup** — hardened synchronization, bridge streaming, and local validation so provider routing fails less often in production.
+- **File review** — smoother review and editing workflows across agent-generated changes.
+- **Extensions marketplace** — stronger OAuth handling and safer extension installation paths.
+- **Multi-agent switching** — more reliable tab and session switching when moving between agents in the same workspace.
+
+### Fixed
+
+- **Provider validation** — resolve failures during setup and prefer dependable local checks where appropriate.
+- **Workspace sidebar** — safer reauthorization and sidebar actions when sessions recover or permissions change.
+
 ## [1.5.6] - 2026-08-30
 
 New multi-agent Chat, one-click GitHub Skills, and simpler provider setup with more reliable workspace recovery.
