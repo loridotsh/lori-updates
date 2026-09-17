@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.8] - 2026-09-17
+
+A calmer, more consistent Lori shell with refined sidebars, onboarding, session tabs, and review panels.
+
+### Improved
+
+- **Onboarding** — clearer first-run flow, live shell preview, provider setup on the welcome path, and the option to remove sample workspaces.
+- **Sidebars** — settings and workspace navigation share one layout; collapsed mode is a true icon rail with updated icons, spacing, and type scale.
+- **Workspaces and sessions** — drag to reorder workspaces and sessions with light motion; cleaner session cards and tab titles, including untitled sessions.
+- **Changes and review** — aligned commit bar, diff header, and review sidebar with clearer section headers and iconography.
+- **App shell** — polished header, buttons, backgrounds, and right-sidebar activity bar for a more cohesive desktop feel.
+
+### Fixed
+
+- **Settings sidebar** — workspace control stays visible and aligned with the rest of settings navigation.
+- **Diff view** — file header height stays stable when switching between changes.
+
 ## [1.5.7] - 2026-09-14
 
 Clearer Enterprise controls in Settings, smoother Chat and source-control sidebars, and more reliable provider and extension setup.
@@ -626,7 +643,9 @@ Lori unifies the AI coding CLIs you already use — Claude Code, Codex, OpenCode
 
 - macOS 11+ on Apple Silicon (M1 or later).
 
-[Unreleased]: https://github.com/loridotsh/lori/compare/v1.5.6...HEAD
+[Unreleased]: https://github.com/loridotsh/lori/compare/v1.5.8...HEAD
+[1.5.8]: https://github.com/loridotsh/lori-updates/releases/tag/v1.5.8
+[1.5.7]: https://github.com/loridotsh/lori-updates/releases/tag/v1.5.7
 [1.5.6]: https://github.com/loridotsh/lori-updates/releases/tag/v1.5.6
 [1.5.5]: https://github.com/loridotsh/lori-updates/releases/tag/v1.5.5
 [1.4.1]: https://github.com/loridotsh/lori-updates/releases/tag/v1.4.1
