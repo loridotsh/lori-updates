@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.9] - 2026-09-25
+
+Publish your own skills to Lori and discover reviewed skills alongside skills.sh.
+
+### Added
+
+- **Lori Skills Registry** — browse published skills, read their files, and install them for your coding agents.
+- **Publish to Lori** — review a personal skill’s exact files and license before submitting it for admin review; follow its status and versions in the Dashboard.
+
+### Improved
+
+- **Skills discovery** — switch between Lori Registry and skills.sh, and see when a Registry skill is already installed.
+- **Personal skills** — create or import locally first, then choose when to submit; manual updates retain your selected agents.
+
+### Fixed
+
+- **Registry updates** — protect local changes during updates and keep blocked-version warnings visible in Needs attention.
+
 ## [1.5.8] - 2026-09-17
 
 A calmer, more consistent Lori shell with refined sidebars, onboarding, session tabs, and review panels.
@@ -643,7 +661,8 @@ Lori unifies the AI coding CLIs you already use — Claude Code, Codex, OpenCode
 
 - macOS 11+ on Apple Silicon (M1 or later).
 
-[Unreleased]: https://github.com/loridotsh/lori/compare/v1.5.8...HEAD
+[Unreleased]: https://github.com/loridotsh/lori/compare/v1.5.9...HEAD
+[1.5.9]: https://github.com/loridotsh/lori-updates/releases/tag/v1.5.9
 [1.5.8]: https://github.com/loridotsh/lori-updates/releases/tag/v1.5.8
 [1.5.7]: https://github.com/loridotsh/lori-updates/releases/tag/v1.5.7
 [1.5.6]: https://github.com/loridotsh/lori-updates/releases/tag/v1.5.6
