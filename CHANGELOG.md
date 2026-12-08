@@ -7,79 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.6.0] - 2026-11-20
+## [1.6.0] - 2026-12-02
 
-Introducing Work: a new mode beside Code for documents, spreadsheets, presentations, research and everyday tasks. It runs with your own models on your computer, or on your organization's Lori Enterprise server.
-
-### Added
-
-#### Work
-
-- **Code and Work modes** — switch from the title bar. Lori remembers your mode, sidebar layout and last Work view.
-- **Bring your own models** — connect OpenAI, Anthropic, Google Gemini, OpenRouter, Groq, Mistral, Together AI, Fireworks, AkashML, Venice AI, any OpenAI-compatible endpoint, or local models through Ollama, LM Studio and vLLM. Keys are kept in your system's secure store. Models load once a key is verified, and each model's context limit is detected for you.
-- **Conversations** — saved history with pinned and recent lists, a by-workspace view, archive, rename and automatic titles. Responses stream with rich Markdown (tables, code, math, footnotes), show the model's reasoning when it provides it, and keep running when you switch conversations or return to Code.
-- **Work in a folder** — give a conversation a folder and Lori can read, search, create, edit and move files inside it, run Python in a sandbox, search the web and read pages. Deleted files go to Work Trash, and nothing outside the folder is touched.
-- **Approvals** — choose **Ask me** to review each command and file change before it runs, or **Approve for me** to let Lori proceed on its own.
-- **@ mentions** — mention files, folders, plugins and skills from the composer.
-- **Office documents without Office** — a built-in document runtime lets Lori create and edit Word, Excel, PowerPoint and PDF files. It also converts older `.doc`, `.xls`, `.ppt` and OpenDocument files, recalculates spreadsheet formulas, and reads scanned pages (English OCR). New documents use designed palettes with contrast-checked text, and can follow your brand colour or template.
-- **Document workspace** — open files in tabs beside the chat, with a folder explorer.
-  - Preview PDFs (thumbnails, zoom, find, text selection), Word, PowerPoint (slide mode), Excel (rendered pages and a Sheets view), images, Markdown and CSV.
-  - Edit text and code files with autosave that never overwrites a newer copy.
-  - Browse and compare earlier versions, export a copy, or open the file in its default app.
-  - Lori's edits to a document are checked and wait for your approval before they replace the file.
-- **Point at what you mean** — drag a box on a PDF page or click a spreadsheet cell to add that context to your message.
-- **Interactive answers** — charts, tables, key figures, calculators, simulations, timelines, step-by-step guides and diagrams appear inside responses, with copy and data download.
-- **Study and presentation artifacts** — mind maps (collapsible, PNG export), quizzes with hints and explanations, flashcards, slide decks with speaker notes and a Present mode, and reports. Save any artifact to your workspace to reopen it, edit it and keep versions.
-- **Files from this response** — every answer lists the files it produced, each one click away in the workspace.
-- **Plugins** — connect Notion, Linear, GitHub, Slack, Asana, ClickUp, Miro, Intercom, Sentry and Exa, then browse each plugin's tools and example prompts. Work plugins and credentials are kept separate from Code.
-- **Skills** — Documents, Spreadsheets, Presentations, PDFs, Research, Meeting preparation, Knowledge capture and Project planning. The four document skills are on by default.
-- **Memory** — Lori remembers your preferences, across Work and for each project folder. Review, edit or forget notes in Settings → Memory, import earlier conversations, or turn memory off for a single conversation. Memory search understands meaning and works offline across languages, after a one-time download of about 135 MB.
-- **Task lists** — on longer jobs, Lori keeps a checklist in the conversation as it works.
-- **Find in conversation** — ⌘F / Ctrl+F searches current and earlier messages and highlights each match.
-- **Notifications** — optional desktop alerts when background work finishes, fails or needs your approval. They never include conversation text, and they are off by default.
-- **Work settings** — General, Appearance, Workspaces, Cloud projects, Memory, and History & learning, all searchable.
-
-#### Work with Lori Enterprise
-
-- **Organization controls** — administrators can turn Work on or off and require Ask me approvals. They can also turn memory off, choose which providers, models, plugins and skills members may use, and offer company-managed model connections whose keys never leave the server.
-- **Cloud Work** — run a conversation on your organization's server instead of this computer, with the models your organization has granted for Cloud.
-- **Projects** — personal and team projects with instructions, reference files and shared conversations.
-  - Move chats into a project.
-  - Open and edit project files, including spreadsheets in a live grid with formulas and undo.
-  - Team projects appear once your administrator enables them.
-- **Usage reporting** — Work usage, with estimated cost from exact model prices, is reported to your organization separately from Code. Conversation text, file contents and credentials are never sent.
+Lori expands Work document tools and improves the reliability of the Desktop installation.
 
 ### Improved
 
-- **Windows and Linux shortcuts** — app shortcuts now use Ctrl (Ctrl+N, Ctrl+Comma, Ctrl+K, Ctrl+1–9, Ctrl+Backslash).
-- **Window state** — Lori reopens at the size and position you left it.
-- **Links in agent replies** — always open in your browser (middle-click included) and can no longer replace the Lori window.
-- **Personal sign-in** — shows the device code with Open browser and Cancel buttons, and offers a clear retry when sign-in fails.
-- **Lori Registry** — asks you to connect a personal Lori account before loading.
-- **Sidebar resizing** — steadier dragging, and widths save correctly.
-- **Chat task plans** — a cleaner checklist with wrapped text; a status label appears only for failed or cancelled tasks.
-- **Provider icons** — refreshed Anthropic and OpenRouter icons that render correctly in light mode.
+- Preview Word documents, spreadsheets, and presentations directly in Work.
 
 ### Fixed
 
-- **Enterprise status** — a late offline check no longer reports "Enterprise is unavailable" after the connection has recovered.
-- **Background Code views** — the file viewer, review panel and terminal no longer take focus or react to shortcuts while Work is in front.
-
-### Security
-
-- Previews and generated content can no longer navigate or control the main Lori window.
-- MCP app sign-in: token refresh is pinned to the authorization server you originally connected to, and stray callbacks can no longer cancel a sign-in in progress.
-- Stricter checks on outgoing connections and on skill downloads from GitHub; connections to the local hook server are limited.
-- Private app files are written with owner-only permissions.
-- Telemetry uploads no longer rely on a key built into the app.
-- Dependencies updated with upstream security fixes.
-
-### Upgrade notes
-
-- **MCP apps connected with OAuth** need to be reconnected once, the next time their sign-in refreshes.
-- **Lori Enterprise members:** Work needs Lori Enterprise 0.2.0 or later. Until your server is updated, Work stays unavailable; Code is unaffected.
-- **Getting started with Work:** Work is on by default for personal use. Add a model under Work → LLM Providers to begin.
-- **Larger download:** the document runtime ships with Lori on macOS (Apple silicon), Windows and Linux (x86-64).
+- Open account sign-in from the Linux AppImage with the system browser.
+- Recover from interrupted downloads of the bundled Office renderer during Desktop builds.
 
 ## [1.5.9] - 2026-09-25
 
@@ -735,7 +674,7 @@ Lori unifies the AI coding CLIs you already use — Claude Code, Codex, OpenCode
 
 - macOS 11+ on Apple Silicon (M1 or later).
 
-[Unreleased]: https://github.com/loridotsh/lori/compare/v1.6.0...HEAD
+[Unreleased]: https://gitlab.com/hoomanhq-group/lori_monorepo/-/compare/desktop-v1.6.0...main
 [1.6.0]: https://github.com/loridotsh/lori-updates/releases/tag/v1.6.0
 [1.5.9]: https://github.com/loridotsh/lori-updates/releases/tag/v1.5.9
 [1.5.8]: https://github.com/loridotsh/lori-updates/releases/tag/v1.5.8
