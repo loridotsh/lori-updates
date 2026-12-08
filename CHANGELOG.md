@@ -7,13 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.6.0] - 2026-12-02
+## [1.6.0] - 2026-11-20
 
-Lori expands Work document tools and improves the reliability of the Desktop installation.
+Introducing **Work mode** in Lori Desktop. Switch between Work and Code to use AI for documents, spreadsheets, presentations, and research alongside your coding projects.
 
-### Improved
+### Added
 
-- Preview Word documents, spreadsheets, and presentations directly in Work.
+- **Work conversations** - keep a searchable history, attach a project folder, and point Lori to files from the composer. Review commands and file changes before they run.
+- **Document tools** - create, edit, and preview PDFs, Word documents, spreadsheets, and presentations. Open files beside the chat and review proposed edits before applying them.
+- **Your choice of model** - connect a model provider, add an OpenAI-compatible endpoint, or use a local model through Ollama, LM Studio, or vLLM.
+- **Research and connected tools** - use web search, Work plugins, and built-in skills for tasks such as document creation and meeting preparation.
+- **Lori Enterprise** - switch to your organization's Cloud Work when enabled. Use the models and project access your organization grants you.
 
 ### Fixed
 
